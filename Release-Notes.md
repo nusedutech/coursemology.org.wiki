@@ -1,8 +1,6 @@
 # Release Notes
 
 ***
-***
-***
 
 ### Version 2.0
 [Milestone 2.0](https://github.com/nusedutech/coursemology.org)
@@ -17,8 +15,6 @@
 * Issue 2
 * Issue 3
 
-***
-***
 ***
 
 ### Version 1.0
@@ -35,6 +31,4 @@
 * Issue 3
 
 
-***
-***
 ***
