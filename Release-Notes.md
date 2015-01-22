@@ -1,13 +1,14 @@
 # Release Notes
 
-### Version 1.7.1
-[Issues closed in milestone 1.7.1](https://github.com/jaredpar/VsVim/issues?q=milestone%3A1.7.1+is%3Aclosed)
+## Version 1.0
+[Milestone 1.0](https://github.com/nusedutech/coursemology.org)
 
-Primary Issues Addressed
-* Better comment support in vimrc
-* Windows clipboard stalls 
-* Undo / Redo bugs 
-* tag blocks
+### Fixed Issues
+* Issue 1
+* Issue 2
+* Issue 3
 
-Patched Issues in 1.7.1.1
-* Double click selection issue
+### KIV Issues
+* Issue 1
+* Issue 2
+* Issue 3
