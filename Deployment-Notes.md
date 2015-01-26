@@ -11,6 +11,7 @@ New Features
 
 Fixed Bugs
 * [#28](https://github.com/nusedutech/coursemology.org/pull/28) Concept tags disappears in MCQ creation [@](https://github.com/nusedutech/coursemology.org/commit/7dd81376de643bafbe11184a9747df8ca1d3285f)
+* [#27](https://github.com/nusedutech/coursemology.org/pull/27) JSON error during materials attachment  [@](https://github.com/nusedutech/coursemology.org/commit/7dd81376de643bafbe11184a9747df8ca1d3285f)
 * [#22](https://github.com/nusedutech/coursemology.org/pull/22) Error Loading Questions Bank - broken when loading string with <> [@](https://github.com/nusedutech/coursemology.org/commit/e7ce85012a37df742a209336b06c2935810119e5)
 * [#21](https://github.com/nusedutech/coursemology.org/issues/21) "Type Error" in Quiz [@](https://github.com/nusedutech/coursemology.org/commit/9a5363528f3bad4610fa2dc9c902a0097588f86a) [@] (https://github.com/nusedutech/coursemology.org/commit/3c5bc074c15d55365d5463642d72bbcd8f6a3606)
 * [#20](https://github.com/nusedutech/coursemology.org/pull/20) Video event under Lesson Plan cannot link to webcasts in IVLE [@](https://github.com/nusedutech/coursemology.org/commit/2fd133031afb09ec91305647bc068d77c1aa5d09)
