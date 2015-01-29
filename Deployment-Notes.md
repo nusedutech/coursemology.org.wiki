@@ -5,9 +5,11 @@
 New Features
 * Hide sign-up and sign-in buttons
 * Video link download in lesson plan (lecturer view)
+* Indicate assessments of questions in question bank view and adding questions
 
 Fixed Bugs
 * [#18](https://github.com/nusedutech/coursemology.org/pull/18) [Forum] Student unable to mark forum topic as read [@](https://github.com/nusedutech/coursemology.org/commit/0ea8e121f6895d7bed234f53c4ab5ad4c2f3889d)
+* [#36](https://github.com/nusedutech/coursemology.org/issues/36) Regulated Training (policy mission) unintended updating of forward levels
 
 ### Deployment 23/01/2015
 
