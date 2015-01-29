@@ -9,7 +9,7 @@ New Features
 
 Fixed Bugs
 * [#18](https://github.com/nusedutech/coursemology.org/pull/18) [Forum] Student unable to mark forum topic as read [@](https://github.com/nusedutech/coursemology.org/commit/0ea8e121f6895d7bed234f53c4ab5ad4c2f3889d)
-* [#36](https://github.com/nusedutech/coursemology.org/issues/36) Regulated Training (policy mission) unintended updating of forward levels
+* [#36](https://github.com/nusedutech/coursemology.org/issues/36) Regulated Training (policy mission) unintended updating of forward levels [@](https://github.com/nusedutech/coursemology.org/commit/1c7aef33d13e6d4263b5d9f336c799512df0ad2e)
 
 ### Deployment 23/01/2015
 
