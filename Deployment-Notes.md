@@ -1,5 +1,21 @@
 # Deployment Notes
 
+### Deployment 24/03/2015
+
+New Features
+* Duplicate folder in Material
+* Zip with subfolder 
+
+Fixed bugs
+* Drag & drop to sort topic-concept tree
+* Add resource twice in lesson plan
+* Upload the same file in Material
+
+### Deployment 15/03/2015
+
+New Features
+* Disable answer before deadline, enable right after that
+
 ### Deployment 08/02/2015
 
 New Features
